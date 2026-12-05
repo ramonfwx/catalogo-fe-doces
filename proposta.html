@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta F&amp;E Doces Distribuidora · Wicity Soft</title>
+<link rel="icon" type="image/png" href="img/wicity-icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #031827;
+  --text: #2b2f3a;
+  --muted: #6b7080;
+  --line: #dfe2e8;
+  --bg: #eceef2;
+  --paper: #ffffff;
+  --accent: #1a73c8;
+  --tint: #f4f8fc;
+  --hot: #c2185b;
+  --font: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 16px; line-height: 1.6; }
+.sheet { max-width: 860px; margin: 32px auto; background: var(--paper); box-shadow: 0 1px 3px rgba(3,24,39,.08), 0 12px 32px rgba(3,24,39,.06); }
+h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; margin: 0; }
+p { margin: 0; }
+.num { font-variant-numeric: tabular-nums; }
+strong { color: var(--ink); font-weight: 600; }
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+
+/* Cabeçalho */
+.letterhead { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding: 26px 56px 18px; border-bottom: 3px solid var(--ink); }
+.letterhead img { height: 46px; width: auto; display: block; }
+.company { font-size: .74rem; color: var(--muted); line-height: 1.45; margin-top: 6px; }
+.doc-meta { text-align: right; font-size: .8rem; color: var(--muted); line-height: 1.5; }
+.doc-meta b { color: var(--ink); font-weight: 600; }
+
+.title { padding: 40px 56px 28px; }
+.kicker { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.title h1 { font-size: clamp(1.8rem, 4.5vw, 2.5rem); font-weight: 800; letter-spacing: -0.02em; margin-top: 8px; }
+.client { margin-top: 22px; display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); }
+.client div { padding: 12px 16px; border-right: 1px solid var(--line); font-size: .9rem; }
+.client div:last-child { border-right: 0; }
+.client small { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+
+/* Seções */
+section { padding: 30px 56px; border-top: 1px solid var(--line); }
+section h2 { font-size: 1.2rem; font-weight: 700; display: flex; gap: 12px; align-items: baseline; margin-bottom: 14px; }
+section h2 .n { color: var(--accent); font-variant-numeric: tabular-nums; min-width: 1.6em; }
+section > p { max-width: 68ch; }
+section > p + p { margin-top: 10px; }
+ul.list, ol.list { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 4px; max-width: 70ch; }
+.cols { grid-template-columns: 1fr 1fr; column-gap: 32px; max-width: none; }
+.note { margin-top: 14px; font-size: .85rem; color: var(--muted); max-width: 70ch; }
+
+/* Figuras */
+figure { margin: 20px 0 0; }
+figcaption { font-size: .8rem; color: var(--muted); margin-top: 8px; }
+figcaption b { color: var(--text); font-weight: 600; }
+.frame { border: 1px solid var(--line); background: var(--tint); padding: 16px; }
+.vit { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.pcard { background: #fff; border: 1px solid var(--line); padding: 10px; display: grid; gap: 4px; align-content: start; }
+.photo { position: relative; aspect-ratio: 1; background: #fff; margin-bottom: 4px; }
+.photo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.photo .lbl { position: absolute; top: 4px; left: 4px; font-size: .62rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 6px; background: var(--ink); color: #fff; }
+.pcard .t { font-weight: 600; font-size: .82rem; line-height: 1.3; color: var(--ink); }
+.pcard .s { font-size: .74rem; color: var(--muted); }
+
+.wa-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.wa { background: #e9e3da; padding: 14px; border: 1px solid var(--line); }
+.bubble { background: #dcf8c6; padding: 10px 12px; font-size: .84rem; line-height: 1.5; white-space: pre-line; border-radius: 6px; box-shadow: 0 1px 1px rgba(0,0,0,.06); }
+
+/* Tabelas */
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+thead th { font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-bottom: 2px solid var(--ink); }
+td.r, th.r { text-align: right; white-space: nowrap; }
+tr.strike td.r { color: var(--muted); text-decoration: line-through; }
+tr.disc td { color: var(--hot); font-weight: 600; }
+tr.total td { font-weight: 800; color: var(--ink); font-size: 1.1rem; border-bottom: 2px solid var(--ink); background: var(--tint); }
+
+.proj { display: grid; gap: 0; margin-top: 6px; }
+.proj div { display: grid; grid-template-columns: 190px 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.proj dt { font-weight: 700; color: var(--ink); }
+.proj dt span { display: block; font-weight: 500; font-size: .82rem; color: var(--muted); }
+.proj dd { margin: 0; font-size: .92rem; }
+
+/* Aceite */
+.sign { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 52px; }
+.sign div { border-top: 1px solid var(--ink); padding-top: 6px; font-size: .85rem; color: var(--muted); }
+.sign b { display: block; color: var(--ink); font-weight: 600; }
+
+footer { padding: 18px 56px 26px; border-top: 3px solid var(--ink); font-size: .76rem; color: var(--muted); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+footer img { height: 22px; width: auto; vertical-align: middle; margin-right: 8px; }
+
+@media (max-width: 680px) {
+  .sheet { margin: 0; box-shadow: none; }
+  .letterhead, .title, section, footer { padding-left: 20px; padding-right: 20px; }
+  .doc-meta { text-align: left; }
+  .client { grid-template-columns: 1fr; }
+  .client div { border-right: 0; border-bottom: 1px solid var(--line); }
+  .client div:last-child { border-bottom: 0; }
+  .vit { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .wa-wrap, .cols, .sign { grid-template-columns: 1fr; }
+  .proj div { grid-template-columns: 1fr; gap: 2px; }
+}
+@media print {
+  body { background: #fff; }
+  .sheet { box-shadow: none; margin: 0; max-width: none; }
+  section { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<article class="sheet">
+
+  <header class="letterhead">
+    <div>
+      <img src="img/wicity-logo.png" alt="Wicity Soft">
+      <div class="company">WiCity Soft Desenvolvimento de Sistemas LTDA · CNPJ <span class="num">69.026.726/0001-08</span><br>
+        <a href="https://wicity.com.br">wicity.com.br</a> · contato@wicity.com.br · <span class="num">+55 44 9167-1595</span></div>
+    </div>
+    <div class="doc-meta">
+      <b>Proposta comercial</b><br>
+      Emitida em <span class="num">05/12/2026</span><br>
+      Válida até <span class="num">20/12/2026</span>
+    </div>
+  </header>
+
+  <div class="title">
+    <div class="kicker">Proposta de desenvolvimento</div>
+    <h1>Catálogo online de doces para revenda</h1>
+    <div class="client">
+      <div><small>Cliente</small>F&amp;E Doces Distribuidora</div>
+      <div><small>Segmento</small>Distribuição de doces</div>
+      <div><small>Desenvolvedor</small>Ramon Lima</div>
+    </div>
+  </div>
+
+  <section>
+    <h2><span class="n">1.</span>Objetivo</h2>
+    <p>Desenvolver um catálogo online para a F&amp;E Doces Distribuidora, reunindo todos os produtos revendidos (pirulitos, balas, chicletes, gomas, doces caseiros, paçocas e mais) em um só lugar. O cliente consulta os produtos, monta o pedido e envia tudo já organizado para o WhatsApp da distribuidora.</p>
+    <p>A negociação, o pagamento e a combinação da entrega continuam no WhatsApp. O site não processa pagamentos.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">2.</span>Funcionamento</h2>
+    <ol class="list">
+      <li>O cliente navega pelas categorias (Pirulitos, Balas, Chicletes, Gomas, Doces caseiros…) e filtra por marca.</li>
+      <li>Pode buscar qualquer produto pelo nome, pela marca ou pelo código.</li>
+      <li>Cada produto aparece com foto, marca, embalagem (caixa, pacote, pote, fardo) e preço.</li>
+      <li>O cliente escolhe as quantidades e adiciona ao pedido.</li>
+      <li>Ao finalizar, o WhatsApp da distribuidora abre com a mensagem do pedido: produtos, quantidades, valores e total.</li>
+    </ol>
+
+    <figure>
+      <div class="frame">
+        <div class="vit">
+          <div class="pcard"><div class="photo"><span class="lbl">Destaque</span><img src="img/p15.jpg" alt="Pirulito Mini Psicodélico"></div><div class="t">Pirulito Mini Psicodélico 50un</div><div class="s">Santa Rita</div></div>
+          <div class="pcard"><div class="photo"><img src="img/p67.jpg" alt="Pop Brinq Mini Sortidos"></div><div class="t">Pop Brinq Mini Sortidos</div><div class="s">Toffano</div></div>
+          <div class="pcard"><div class="photo"><img src="img/p10.jpg" alt="Chicle Fini Salada de Frutas"></div><div class="t">Chicle Fini Salada de Frutas 450g</div><div class="s">Fini</div></div>
+          <div class="pcard"><div class="photo"><span class="lbl">Novo</span><img src="img/p04.jpg" alt="Pirulito Diploko Lollipop Zoo"></div><div class="t">Pirulito Diploko Lollipop Zoo</div><div class="s">Diploko</div></div>
+        </div>
+      </div>
+      <figcaption><b>Figura 1.</b> Produtos da F&amp;E no protótipo do catálogo, já com as fotos reais enviadas pela distribuidora.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="wa-wrap">
+        <div class="wa">
+          <div class="bubble num"><b>Pedido · F&amp;E Doces Distribuidora</b>
+Cliente: Mercadinho São José
+
+• 3x Pirulito Mini Psicodélico 50un — R$ 38,70
+• 2x Pop Brinq Mini Sortidos — R$ 31,80
+• 1x Chicle Fini Salada de Frutas 450g — R$ 16,90
+
+<b>Total: R$ 87,40</b></div>
+        </div>
+        <p style="font-size:.92rem">A mensagem é gerada automaticamente a partir do carrinho. A distribuidora recebe o pedido completo, sem precisar perguntar produto, embalagem ou quantidade. Com os preços cadastrados, o total aparece calculado.</p>
+      </div>
+      <figcaption><b>Figura 2.</b> Exemplo da mensagem recebida no WhatsApp. Cliente e valores são apenas demonstrativos.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2><span class="n">3.</span>Escopo do projeto</h2>
+    <ul class="list cols">
+      <li>Layout adaptado para celular e computador</li>
+      <li>Identidade visual com as cores da F&amp;E</li>
+      <li>Categorias de produtos e filtro por marca</li>
+      <li>Busca por nome, marca ou código</li>
+      <li>Seção de destaques e novidades</li>
+      <li>Carrinho com envio do pedido ao WhatsApp</li>
+      <li>Painel administrativo de acesso pelo celular</li>
+      <li>Cadastro inicial de até 80 produtos</li>
+      <li>Tratamento das fotos (corte e padronização)</li>
+      <li>Domínio próprio e certificado de segurança</li>
+      <li>Otimização básica para buscas no Google</li>
+      <li>Treinamento de uso do painel</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">4.</span>Painel de gestão</h2>
+    <p>A própria distribuidora administra o catálogo pelo celular, sem depender do desenvolvedor no dia a dia.</p>
+    <ul class="list cols">
+      <li>Cadastrar novos produtos quando chegar mercadoria</li>
+      <li>Enviar e trocar fotos</li>
+      <li>Alterar nome, embalagem e preço</li>
+      <li>Marcar produto como esgotado ou disponível</li>
+      <li>Destacar produtos como novidade ou promoção</li>
+      <li>Ocultar ou excluir produtos</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">5.</span>Investimento</h2>
+    <table>
+      <thead><tr><th>Item</th><th class="r">Valor</th></tr></thead>
+      <tbody>
+        <tr class="strike"><td>Desenvolvimento do catálogo online completo</td><td class="r num">R$ 2.800,00</td></tr>
+        <tr class="disc"><td>Desconto especial para fechamento dentro da validade</td><td class="r num">− R$ 800,00</td></tr>
+        <tr class="total"><td>Valor do desenvolvimento</td><td class="r num">R$ 2.000,00</td></tr>
+        <tr><td>Mensalidade (hospedagem, domínio e suporte)</td><td class="r num">R$ 150,00/mês</td></tr>
+        <tr><td>Prazo de entrega</td><td class="r">15 dias úteis</td></tr>
+      </tbody>
+    </table>
+    <p class="note">O desconto vale para aprovação até <span class="num">20/12/2026</span>. Depois dessa data, vale o valor integral.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">6.</span>Mensalidade</h2>
+    <p>A mensalidade cobre os custos de manter o site e o painel funcionando, além do suporte técnico.</p>
+    <ul class="list cols">
+      <li>Hospedagem do site e do painel</li>
+      <li>Banco de dados dos produtos</li>
+      <li>Renovação do domínio próprio</li>
+      <li>Certificado de segurança (HTTPS)</li>
+      <li>Backups periódicos</li>
+      <li>Suporte técnico via WhatsApp</li>
+      <li>Correções e atualizações do sistema</li>
+      <li>Pequenos ajustes de texto e imagens</li>
+    </ul>
+    <p class="note">A cobrança começa no mês seguinte à publicação do site.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">7.</span>Condições comerciais</h2>
+    <table>
+      <tbody>
+        <tr><td style="width:34%"><strong>Forma de pagamento</strong></td><td>50% na aprovação da proposta e 50% na entrega do site, via Pix ou transferência. Também é possível parcelar em até 6x no cartão de crédito por link de pagamento, com acréscimo das taxas de parcelamento da plataforma.</td></tr>
+        <tr><td><strong>Prazo de entrega</strong></td><td>15 dias úteis, contados a partir do pagamento da entrada e do recebimento do material.</td></tr>
+        <tr><td><strong>Ajustes de layout</strong></td><td>Até duas rodadas de ajustes antes da publicação.</td></tr>
+        <tr><td><strong>Validade</strong></td><td>15 dias a partir da emissão (até <span class="num">20/12/2026</span>).</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="n">8.</span>Serviços adicionais</h2>
+    <table>
+      <thead><tr><th>Serviço</th><th class="r">Valor</th></tr></thead>
+      <tbody>
+        <tr><td>Cadastro de produtos além dos 80 iniciais</td><td class="r num">R$ 5 por produto</td></tr>
+        <tr><td>Novas funcionalidades fora do escopo</td><td class="r">Sob consulta</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="n">9.</span>Material necessário</h2>
+    <ul class="list">
+      <li>Logotipo da F&amp;E Doces Distribuidora</li>
+      <li>Lista de produtos com marca, embalagem e preço</li>
+      <li>Fotos dos produtos (as já enviadas serão aproveitadas)</li>
+      <li>Número de WhatsApp que receberá os pedidos</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">10.</span>Próximas etapas</h2>
+    <ol class="list">
+      <li>Aprovação da proposta</li>
+      <li>Pagamento da entrada e envio do material</li>
+      <li>Apresentação do layout final para aprovação</li>
+      <li>Desenvolvimento, cadastro dos produtos e treinamento do painel</li>
+      <li>Publicação do site e pagamento do saldo</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span class="n">11.</span>Projetos desenvolvidos</h2>
+    <p>Alguns projetos da Wicity Soft já em funcionamento:</p>
+    <dl class="proj">
+      <div><dt>Linksouw<span>Plataforma web</span></dt><dd>Página de bio com links, loja, pedidos pelo WhatsApp e estatísticas de acesso.<br><a href="https://linksouw.com.br/">linksouw.com.br</a></dd></div>
+      <div><dt>WiCity<span>Produto SaaS</span></dt><dd>Hotspot e Wi-Fi marketing com portal personalizado, captação de contatos e cobrança por Pix.<br><a href="https://wicity.com.br/">wicity.com.br</a></dd></div>
+      <div><dt>Central JSouzaNet<span>Aplicação web</span></dt><dd>Central web de atendimento de uso interno da equipe de um provedor de internet.<br><span style="color:var(--muted)">central.jsouzanet.com.br (acesso restrito)</span></dd></div>
+    </dl>
+    <p class="note">Mais projetos em <a href="https://wicity.com.br/projetos/">wicity.com.br/projetos</a>.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">12.</span>Aceite</h2>
+    <p>Declaro que li e aprovo esta proposta, no valor de <strong class="num">R$ 2.000,00</strong> pelo desenvolvimento e <strong class="num">R$ 150,00/mês</strong> de mensalidade.</p>
+    <div class="sign">
+      <div><b>Responsável</b>F&amp;E Doces Distribuidora</div>
+      <div><b>Ramon Lima</b>Desenvolvedor · Wicity Soft</div>
+    </div>
+    <p class="note">Data: ____/____/________</p>
+  </section>
+
+  <footer>
+    <span><img src="img/wicity-icone.png" alt="">WiCity Soft Desenvolvimento de Sistemas LTDA · CNPJ <span class="num">69.026.726/0001-08</span></span>
+    <span>wicity.com.br · Proposta comercial · F&amp;E Doces</span>
+  </footer>
+
+</article>
+</body>
+</html>
