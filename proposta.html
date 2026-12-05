@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="img/wicity-icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Geist:wght@600&display=swap" rel="stylesheet">
 <style>
 :root {
   --ink: #031827;
@@ -33,7 +33,9 @@ a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px
 
 /* Cabeçalho */
 .letterhead { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding: 26px 56px 18px; border-bottom: 3px solid var(--ink); }
-.letterhead img { height: 46px; width: auto; display: block; }
+.logo { display: flex; align-items: center; gap: 10px; }
+.logo img { height: 34px; width: auto; display: block; }
+.logo span { font-family: "Geist", var(--font); font-weight: 600; font-size: 1.45rem; letter-spacing: -0.03em; color: var(--ink); }
 .company { font-size: .74rem; color: var(--muted); line-height: 1.45; margin-top: 6px; }
 .doc-meta { text-align: right; font-size: .8rem; color: var(--muted); line-height: 1.5; }
 .doc-meta b { color: var(--ink); font-weight: 600; }
@@ -119,9 +121,9 @@ footer img { height: 22px; width: auto; vertical-align: middle; margin-right: 8p
 
   <header class="letterhead">
     <div>
-      <img src="img/wicity-logo.png" alt="Wicity Soft">
+      <div class="logo"><img src="img/logo-azul.svg" alt=""><span>Wicity Soft</span></div>
       <div class="company">WiCity Soft Desenvolvimento de Sistemas LTDA · CNPJ <span class="num">69.026.726/0001-08</span><br>
-        <a href="https://wicity.com.br">wicity.com.br</a> · contato@wicity.com.br · <span class="num">+55 44 9167-1595</span></div>
+        <a href="https://ramonfwx.github.io/wicity-soft-site/">ramonfwx.github.io/wicity-soft-site</a> · contato@wicity.com.br · <span class="num">+55 44 9167-1595</span></div>
     </div>
     <div class="doc-meta">
       <b>Proposta comercial</b><br>
@@ -300,7 +302,7 @@ Cliente: Mercadinho São José
       <div><dt>WiCity<span>Produto SaaS</span></dt><dd>Hotspot e Wi-Fi marketing com portal personalizado, captação de contatos e cobrança por Pix.<br><a href="https://wicity.com.br/">wicity.com.br</a></dd></div>
       <div><dt>Central JSouzaNet<span>Aplicação web</span></dt><dd>Central web de atendimento de uso interno da equipe de um provedor de internet.<br><span style="color:var(--muted)">central.jsouzanet.com.br (acesso restrito)</span></dd></div>
     </dl>
-    <p class="note">Mais projetos em <a href="https://wicity.com.br/projetos/">wicity.com.br/projetos</a>.</p>
+    <p class="note">Mais projetos e informações no nosso site: <a href="https://ramonfwx.github.io/wicity-soft-site/projetos/">ramonfwx.github.io/wicity-soft-site/projetos</a>.</p>
   </section>
 
   <section>
@@ -314,8 +316,8 @@ Cliente: Mercadinho São José
   </section>
 
   <footer>
-    <span><img src="img/wicity-icone.png" alt="">WiCity Soft Desenvolvimento de Sistemas LTDA · CNPJ <span class="num">69.026.726/0001-08</span></span>
-    <span>wicity.com.br · Proposta comercial · F&amp;E Doces</span>
+    <span><img src="img/logo-escuro.svg" alt="">WiCity Soft Desenvolvimento de Sistemas LTDA · CNPJ <span class="num">69.026.726/0001-08</span></span>
+    <span>Proposta comercial · F&amp;E Doces</span>
   </footer>
 
 </article>
